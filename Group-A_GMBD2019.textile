@@ -1,0 +1,9 @@
+**Description**
+We have taken these datasets from Data Society. 
+The data is related with direct marketing campaigns (phone calls) of a Portuguese banking institution.
+
+**Summary**
+Input variables:
+
+1. Bank client data:
+* 
